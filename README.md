@@ -144,3 +144,4 @@ _Add screenshots of Dashboard, Notifications, Priority Inbox, and Detail pages h
 - Notification grouping by date
 - Bulk mark-as-read
 - Server-side pagination
+  By Parth
